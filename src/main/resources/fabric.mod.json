@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "afterbreath",
+  "version": "${version}",
+  "name": "Afterbreath",
+  "description": "Return to your death location as a ghost.",
+  "authors": [
+    "ludwici"
+  ],
+  "license": "All Rights Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.ludwici.afterbreath.Afterbreath"
+    ]
+  },
+  "mixins": [
+    "afterbreath.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.3",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

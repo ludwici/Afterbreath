@@ -1,0 +1,7 @@
+{
+  "afterbreath.ghost": "Вы стали призраком. Вернитесь к месту смерти.",
+  "afterbreath.distance": "Место смерти: %s блоков | %s, %s, %s",
+  "afterbreath.dimension": "Место смерти: %s | %s, %s, %s",
+  "afterbreath.revived": "Вы вернулись к жизни.",
+  "afterbreath.not_ghost": "Этот игрок не является призраком."
+}
