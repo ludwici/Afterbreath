@@ -1,0 +1,7 @@
+{
+  "afterbreath.ghost": "You are a ghost. Return to your death location.",
+  "afterbreath.distance": "Death location: %s blocks | %s, %s, %s",
+  "afterbreath.dimension": "Death location: %s | %s, %s, %s",
+  "afterbreath.revived": "You have returned to life.",
+  "afterbreath.not_ghost": "That player is not a ghost."
+}

@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.ludwici.afterbreath.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ServerPlayerMixin",
+    "PlayerMixin",
+    "ServerPlayerGameModeMixin",
+    "PickupMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

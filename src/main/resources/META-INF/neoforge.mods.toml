@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="afterbreath"
+version="${version}"
+displayName="Afterbreath"
+authors="ludwici"
+description="Return to your death location as a ghost."
+
+[[mixins]]
+config="afterbreath.mixins.json"
+
+[[dependencies.afterbreath]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.214,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.afterbreath]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
